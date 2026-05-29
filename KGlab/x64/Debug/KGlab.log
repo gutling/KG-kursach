@@ -1,0 +1,22 @@
+﻿  Camera.cpp
+  GUItextRectangle.cpp
+  Light.cpp
+  main.cpp
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(143,23): warning C4305: инициализация: усечение из "double" в "GLfloat"
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(143,28): warning C4305: инициализация: усечение из "double" в "GLfloat"
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(143,33): warning C4305: инициализация: усечение из "double" в "GLfloat"
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(145,23): warning C4305: инициализация: усечение из "double" в "GLfloat"
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(145,28): warning C4305: инициализация: усечение из "double" в "GLfloat"
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(145,33): warning C4305: инициализация: усечение из "double" в "GLfloat"
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(149,28): warning C4838: Преобразование из "double" в "GLfloat" требует сужающего преобразования.
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(149,28): warning C4244: инициализация: преобразование "double" в "GLfloat", возможна потеря данных
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(149,34): warning C4838: Преобразование из "double" в "GLfloat" требует сужающего преобразования.
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(149,34): warning C4244: инициализация: преобразование "double" в "GLfloat", возможна потеря данных
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(149,40): warning C4838: Преобразование из "double" в "GLfloat" требует сужающего преобразования.
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\Light.cpp(149,40): warning C4244: инициализация: преобразование "double" в "GLfloat", возможна потеря данных
+  MyOGL.cpp
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\MyOGL.cpp(142,27): warning C4244: аргумент: преобразование "WPARAM" в "int", возможна потеря данных
+C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\KGlab\MyOGL.cpp(145,29): warning C4244: аргумент: преобразование "WPARAM" в "int", возможна потеря данных
+  Render.cpp
+  Создание кода...
+  KGlab.vcxproj -> C:\Users\trofi\OneDrive\Рабочий стол\gleb\kg\LAB2\x64\Debug\KGlab.exe
